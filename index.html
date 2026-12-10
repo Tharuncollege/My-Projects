@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Projects — Suresh Kumar Tharun Raj</title>
+  <meta name="description" content="Applied Data Science, Data Analytics, AI Engineering, and Machine Learning projects built by Suresh Kumar Tharun Raj." />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="page-shell" id="pageShell">
+    <header class="hero" id="heroSection">
+      <div class="hero-top">
+        <span class="badge">B.S. in Data Science</span>
+        <span class="badge badge-accent">Open to YC &amp; Wellfound Startup Roles</span>
+      </div>
+      <h1 id="ownerName">My Projects</h1>
+      <p class="subtitle" id="ownerHeadline">
+        Suresh Kumar Tharun Raj — Data Science, Data Analyst, AI Engineer &amp; Machine Learning Engineer
+      </p>
+      <p class="intro">
+        Proof-of-work builds tailored to startup engineering &amp; data problems—each designed with a concrete system improvement over baseline workflows.
+      </p>
+      <div class="hero-links">
+        <a class="btn btn-primary" id="githubLink" href="https://github.com/Tharuncollege" target="_blank" rel="noopener noreferrer">GitHub Profile</a>
+        <a class="btn btn-secondary" id="linkedinLink" href="https://www.linkedin.com/in/suresh-kumar-tharun-raj-2a4050254/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a class="btn btn-secondary" id="emailLink" href="mailto:tharuncollege25@gmail.com">Email Me</a>
+        <button class="btn btn-ghost" id="toggleEmbedModalBtn" type="button">Embed on Your Website</button>
+      </div>
+    </header>
+
+    <section class="stats-bar" id="statsBar" aria-label="Portfolio summary">
+      <div class="stat-item">
+        <span class="stat-value" id="statTotal">0</span>
+        <span class="stat-label">Projects Shipped</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-value" id="statStacks">0</span>
+        <span class="stat-label">Core Technologies</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-value">PR-Based</span>
+        <span class="stat-label">CI-Validated Updates</span>
+      </div>
+    </section>
+
+    <section class="controls" aria-label="Filter projects">
+      <div class="filter-pills" id="roleFilters" role="tablist" aria-label="Filter by role"></div>
+      <div class="search-wrap">
+        <input
+          type="search"
+          id="searchInput"
+          class="search-input"
+          placeholder="Search projects, startups, stacks..."
+          aria-label="Search projects"
+        />
+      </div>
+    </section>
+
+    <main>
+      <div id="projectsGrid" class="projects-grid" aria-live="polite"></div>
+      <div id="emptyState" class="empty-state hidden">
+        No projects match the current filter.
+      </div>
+    </main>
+
+    <footer class="footer" id="footerSection">
+      <span>Maintained via PR-based automation ·</span>
+      <a href="./data/projects.json" target="_blank" rel="noopener noreferrer">JSON Feed</a>
+      <span>·</span>
+      <a href="https://github.com/Tharuncollege/My-Projects" target="_blank" rel="noopener noreferrer">Source Repo</a>
+    </footer>
+  </div>
+
+  <dialog id="embedDialog" class="embed-dialog">
+    <div class="dialog-header">
+      <h2>Show These Projects on Your Website</h2>
+      <button id="closeEmbedDialogBtn" class="close-btn" type="button" aria-label="Close">&times;</button>
+    </div>
+    <p class="dialog-note">
+      Add this snippet anywhere on your personal website to render your live GitHub Pages project list automatically:
+    </p>
+    <pre class="code-block"><code id="embedScriptSnippet">&lt;div id="tharun-projects"&gt;&lt;/div&gt;
+&lt;script src="https://tharuncollege.github.io/My-Projects/embed.js" data-target="#tharun-projects"&gt;&lt;/script&gt;</code></pre>
+    <p class="dialog-note">Or embed cleanly as an iframe:</p>
+    <pre class="code-block"><code>&lt;iframe
+  src="https://tharuncollege.github.io/My-Projects/?embed=true"
+  style="width:100%;min-height:680px;border:0;border-radius:12px;"
+  loading="lazy"
+  title="Suresh Kumar Tharun Raj Projects"&gt;&lt;/iframe&gt;</code></pre>
+  </dialog>
+
+  <script src="./app.js" type="module"></script>
+</body>
+</html>

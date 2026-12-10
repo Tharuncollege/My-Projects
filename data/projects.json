@@ -1,0 +1,65 @@
+{
+  "owner": {
+    "name": "Suresh Kumar Tharun Raj",
+    "headline": "B.S. in Data Science · Data Science, Data Analytics, AI & ML Engineering",
+    "email": "tharuncollege25@gmail.com",
+    "github": "https://github.com/Tharuncollege",
+    "linkedin": "https://www.linkedin.com/in/suresh-kumar-tharun-raj-2a4050254/",
+    "targetRoles": [
+      "Data Science",
+      "Data Analyst",
+      "AI Engineer",
+      "Machine Learning Engineer"
+    ]
+  },
+  "projects": [
+    {
+      "id": "tapza-voice-rag-poc",
+      "title": "Tapza Voice & RAG Micro-Service PoC",
+      "company": "Tapza Technologies",
+      "roleTags": [
+        "AI Engineer",
+        "Machine Learning Engineer"
+      ],
+      "summary": "Low-latency asynchronous voice-enabled AI assistant PoC for pharmacy inventory lookup, emergency dosage checks, and real-time prescription verification.",
+      "problemSolved": "Slow manual drug inventory and interaction checks in sterile healthcare ERP workflows.",
+      "systemImprovement": "Combined cached vector search with LangGraph intent routing (routine vs. urgent dosage) and SSE chunked streaming over FastAPI asyncio for sub-second cached responses.",
+      "techStack": [
+        "Python",
+        "FastAPI",
+        "LangGraph",
+        "LangChain Core",
+        "Qdrant Client",
+        "Pydantic",
+        "Uvicorn",
+        "asyncio"
+      ],
+      "repoUrl": "https://github.com/Tharuncollege/tapza-voice-rag-poc",
+      "liveUrl": "",
+      "addedAt": "2026-08-26",
+      "featured": true
+    },
+    {
+      "id": "pridiction-of-dyslexia",
+      "title": "Prediction of Dyslexia (CatBoost Experiment)",
+      "company": "ML Research",
+      "roleTags": [
+        "Data Science",
+        "Machine Learning Engineer"
+      ],
+      "summary": "Gradient-boosted tabular modeling experiment tracking training curves and error logs with CatBoost for dyslexia prediction.",
+      "problemSolved": "Structured experiment tracking of tabular model convergence and training error trajectories.",
+      "systemImprovement": "Captured structured CatBoost training metadata, time-remaining telemetry, and TensorBoard event logs for reproducible evaluation.",
+      "techStack": [
+        "Python",
+        "CatBoost",
+        "TensorBoard Events",
+        "Tabular ML"
+      ],
+      "repoUrl": "https://github.com/Tharuncollege/Pridiction-of-Dyslexia",
+      "liveUrl": "",
+      "addedAt": "2026-12-10",
+      "featured": false
+    }
+  ]
+}
