@@ -1,7 +1,7 @@
 {
   "owner": {
     "name": "Suresh Kumar Tharun Raj",
-    "headline": "B.S. in Data Science · Data Science, Data Analytics, AI & ML Engineering",
+    "headline": "B.S. in Data Science \u00b7 Data Science, Data Analytics, AI & ML Engineering",
     "email": "tharuncollege25@gmail.com",
     "github": "https://github.com/Tharuncollege",
     "linkedin": "https://www.linkedin.com/in/suresh-kumar-tharun-raj-2a4050254/",
@@ -13,6 +13,33 @@
     ]
   },
   "projects": [
+    {
+      "id": "elip-match-reason-engine",
+      "title": "Elip Match & Reason Engine",
+      "company": "Elip AI (YC W25)",
+      "roleTags": [
+        "AI Engineer",
+        "Machine Learning Engineer",
+        "Data Science"
+      ],
+      "summary": "Constraint-aware startup job retrieval API, plain-English grounded match reason generator, and automated evaluation harness built with Python, FastAPI, PostgreSQL/SQL, NumPy, and Docker.",
+      "problemSolved": "Naive resume cosine retrieval leaks 'would never take' dealbreakers (agencies, pure-frontend/management traps, wrong locations) and emits vague boilerplate match reasons.",
+      "systemImprovement": "Added conversational HardExclusion SQL pre-filtering, intent-weighted hybrid ranking, and automated reason evals\u2014raising Precision@3 from 0.5000 to 0.8333, MRR from 0.6042 to 1.0000, cutting constraint violations from 45.83% to 0.00%, and achieving 100.00% reason groundedness and specificity.",
+      "techStack": [
+        "Python",
+        "FastAPI",
+        "PostgreSQL",
+        "SQL",
+        "NumPy",
+        "Docker",
+        "Pydantic",
+        "LLM Evals"
+      ],
+      "repoUrl": "https://github.com/Tharuncollege/elip-match-reason-engine",
+      "liveUrl": "",
+      "addedAt": "2026-12-10",
+      "featured": true
+    },
     {
       "id": "tapza-voice-rag-poc",
       "title": "Tapza Voice & RAG Micro-Service PoC",
